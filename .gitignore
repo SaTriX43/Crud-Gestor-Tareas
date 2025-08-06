@@ -1,0 +1,66 @@
+﻿#------------------------------------------------------------------
+# Visual Studio
+#
+# Descarga la última versión de aquí: https://github.com/github/gitignore
+#------------------------------------------------------------------
+
+# Build
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Tt]emp/
+*.suo
+*.user
+*.pdb
+*.suo
+*.suo.bak
+*.suo.user
+*.suo.user.lock
+*.suo.lock
+_ReSharper.*/
+[Cc]ache/
+[Ss]erver/
+
+# Visual Studio Code
+.vscode/
+
+# Packages
+packages/
+node_modules/
+
+# Logs
+log/
+logs/
+*.log
+
+# NuGet
+*.nupkg
+*.snupkg
+*.bak
+*.idb
+*.log
+*.log.bak
+*.sdf
+*.ldf
+
+# Project files
+*.csproj.user
+*.csproj.vspscc
+*.sln.docstates
+
+# Publish
+Publish/
+
+# Database
+[Dd]ata/
+*.mdf
+*.ldf
+*.bak
+
+# Environment variables
+*.env
+.env.local
+.env.development
+.env.staging
+.env.production
