@@ -4,6 +4,13 @@
 # Descarga la última versión de aquí: https://github.com/github/gitignore
 #------------------------------------------------------------------
 
+# Ignorar la carpeta de Visual Studio
+.vs/
+
+# Ignorar archivos de compilación
+[Bb]in/
+[Oo]bj/
+
 # Build
 [Dd]ebug/
 [Rr]elease/
